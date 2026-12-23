@@ -2,7 +2,7 @@
 
 Projekt ma na celu naukę i eksperymentowanie/troubleshooting w środowisku zbliżonym do firmowego. Całość jest oparta na klastrze 3 nodów z Proxmox VE + Ceph oraz 6 nodach z Rocky Linux pod klaster Kubernetesa (3 control plane, 3 workery). Dodatkowo osobny host służy jako router/firewall z OPNsensem.
 
-![Homelab statystyki](http://eilabph.cluster129.hosting.ovh.net/lab/power.svg)
+![Homelab statystyki](http://eilabph.cluster129.hosting.ovh.net/lab/power.svg?v=2)
 
 ## Usługi
 
